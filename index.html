@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>happy new year</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amiri+Quran&family=Cormorant+Garamond:ital,wght@1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+
+  <main class="stage" id="mainStage">
+    <h1 class="title" id="title">happy new year</h1>
+
+    <div class="scene" id="scene" aria-hidden="true">
+      <div class="heart" id="heart">♥</div>
+
+      <div class="char-wrap left-char" id="leftChar">
+        <img
+          src="https://i.ibb.co/WWgmvWtV/IMG-0557.png"
+          alt=""
+          class="char-img"
+          id="coupleImg"
+        />
+      </div>
+    </div>
+
+    <div class="gift-stage" id="giftStage" aria-live="polite">
+      <button class="gift-btn" id="giftBtn" type="button" aria-label="Open gift">
+        <img
+          src="https://i.ibb.co/ynvNRsj9/Firefly-Remove-Background.png"
+          alt="Gift"
+          class="gift-img"
+          id="giftImg"
+        />
+      </button>
+      <p class="gift-hint" id="giftHint">tap the gift</p>
+
+      <div class="after-gift" id="afterGift">
+        <p class="timeline-line" id="timelineLine">Our relationship in two years</p>
+
+        <div class="follow-block" id="followBlock">
+          <p class="follow-question" id="followQuestion">Do you want to follow?</p>
+
+          <div class="choice-boxes" dir="ltr" role="group" aria-label="Follow choices">
+            <button class="choice-box wrong-btn" id="wrongBtn" type="button" aria-label="No">✕</button>
+            <button class="choice-box right-btn" id="rightBtn" type="button" aria-label="Yes">✓</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="quiz-stage" id="quizStage" aria-live="polite">
+      <p class="quiz-intro" id="quizIntro">First, we have a simple test</p>
+
+      <div class="quiz-card show" id="quizCard">
+        <p class="quiz-question" id="quizQuestion">When will we complete our second year?</p>
+
+        <div class="quiz-options" id="quizOptions" dir="ltr">
+          <button class="quiz-option" type="button" data-answer="wrong">14/2</button>
+          <button class="quiz-option" type="button" data-answer="correct">5/12</button>
+          <button class="quiz-option" type="button" data-answer="wrong">9/8</button>
+          <button class="quiz-option" type="button" data-answer="wrong">21/10</button>
+        </div>
+      </div>
+
+      <p class="quiz-feedback" id="quizFeedback">You have another chance</p>
+    </section>
+
+    <div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+  </main>
+
+  <section class="ar-stage is-hidden" id="arStage" dir="rtl" aria-label="رسالة التهنئة">
+    <canvas id="arStarsCanvas"></canvas>
+
+    <div class="ar-content">
+      <p class="ar-text">أتمنى كل عام تكونين معي ، جنبي وحولي</p>
+
+      <div class="env-scene" id="envScene">
+        <p class="env-top-caption" id="envTopCaption">
+          اسف لاني مقدر اعطيك بوكيه ورد حقيقي بس هذه لك حبيبتي
+        </p>
+
+        <div class="env-wrap" id="envWrap">
+          <button
+            class="envelope"
+            id="envelopeBtn"
+            type="button"
+            aria-expanded="false"
+            aria-label="الظرف"
+          >
+            <span class="env-back"></span>
+
+            <span class="env-bouquet-card">
+              <img
+                src="https://i.ibb.co/5gN62xpf/IMG-0575.jpg"
+                alt="IMG 0575"
+                class="env-bouquet-img"
+              />
+            </span>
+
+            <span class="env-front"></span>
+            <span class="env-flap"></span>
+            <span class="env-seal" aria-hidden="true">♥</span>
+          </button>
+
+          <svg class="pink-cursor" id="pinkCursor" viewBox="0 0 16 20" aria-hidden="true">
+            <path
+              fill="#d85b86"
+              d="M1 1h2v1h1v1h1v1h1v1h1v1h1v1H7v1H6v2H5v2H4v2H2v-2H1v-2H0v-1h1v-1h1V1z"
+            />
+            <path
+              fill="#ffd6e5"
+              d="M2 3h1v1h1v1h1v1h1v1h1v1H6v1H5v2H4v2H3v-2H2v-2H1V3z"
+            />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="house-stage is-hidden" id="houseStage" dir="rtl" aria-label="وين أصايل وميمي؟">
+    <header class="house-header">
+      <p class="house-title" id="houseTitle">وين أصايل وميمي؟</p>
+      <p class="house-counter" id="houseCounter" aria-live="polite">0 / 2</p>
+    </header>
+
+    <div class="house-world" id="houseWorld">
+      <img src="https://i.ibb.co/bjYXqtWZ/IMG-0578.jpg" alt="" class="tree-img tree-back-left" aria-hidden="true" />
+      <img src="https://i.ibb.co/bjYXqtWZ/IMG-0578.jpg" alt="" class="tree-img tree-back-right" aria-hidden="true" />
+      <img src="https://i.ibb.co/bjYXqtWZ/IMG-0578.jpg" alt="" class="tree-img tree-front-left" aria-hidden="true" />
+      <img src="https://i.ibb.co/bjYXqtWZ/IMG-0578.jpg" alt="" class="tree-img tree-front-right" aria-hidden="true" />
+
+      <img
+        src="https://i.ibb.co/PGppLrFc/IMG-0577.jpg"
+        alt="البيت"
+        class="house-img"
+      />
+
+      <button
+        type="button"
+        class="hidden-char char-asayel"
+        id="findAsayel"
+        data-found="false"
+        aria-label="أصايل"
+      >
+        <img
+          src="https://i.ibb.co/WWgmvWtV/IMG-0557.png"
+          alt=""
+          class="hidden-char-img"
+        />
+      </button>
+
+      <button
+        type="button"
+        class="hidden-char char-mimi"
+        id="findMimi"
+        data-found="false"
+        aria-label="ميمي"
+      >
+        <img
+          src="https://i.ibb.co/WWgmvWtV/IMG-0557.png"
+          alt=""
+          class="hidden-char-img"
+        />
+      </button>
+
+      <div class="house-ground" id="houseGround">
+        <span class="flower-mask fm-1"><img src="https://i.ibb.co/8LTbdqnv/IMG-0579.jpg" alt="" aria-hidden="true" /></span>
+        <span class="flower-mask fm-2"><img src="https://i.ibb.co/8LTbdqnv/IMG-0579.jpg" alt="" aria-hidden="true" /></span>
+        <span class="flower-mask fm-3"><img src="https://i.ibb.co/8LTbdqnv/IMG-0579.jpg" alt="" aria-hidden="true" /></span>
+        <span class="flower-mask fm-4"><img src="https://i.ibb.co/8LTbdqnv/IMG-0579.jpg" alt="" aria-hidden="true" /></span>
+        <span class="flower-mask fm-5"><img src="https://i.ibb.co/8LTbdqnv/IMG-0579.jpg" alt="" aria-hidden="true" /></span>
+        <span class="flower-mask fm-6"><img src="https://i.ibb.co/8LTbdqnv/IMG-0579.jpg" alt="" aria-hidden="true" /></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="match-stage is-hidden" id="matchStage" dir="rtl" aria-label="لعبة التوصيل">
+    <header class="match-header">
+      <h2 class="match-title">شطورة يلا الحين لعبة ثانية</h2>
+      <p class="match-progress" id="matchProgress">0 / 5</p>
+    </header>
+
+    <div class="match-board" id="matchBoard">
+      <svg class="match-lines" id="matchLines" aria-hidden="true"></svg>
+
+      <div class="match-col match-left" id="matchLeft" role="list">
+        <button type="button" class="match-item" data-side="left" data-id="1">أول سكس بيننا وش الكلمة اللي قلتيها</button>
+        <button type="button" class="match-item" data-side="left" data-id="2">أول سبة قلتيها لي</button>
+        <button type="button" class="match-item" data-side="left" data-id="3">أول هدية عطيتيني إياها</button>
+        <button type="button" class="match-item" data-side="left" data-id="4">وش أفضل ساعة بالدنيا</button>
+        <button type="button" class="match-item" data-side="left" data-id="5">أنا</button>
+      </div>
+
+      <div class="match-col match-right" id="matchRight" role="list">
+        <button type="button" class="match-item" data-side="right" data-id="4">ساعة المحنة</button>
+        <button type="button" class="match-item" data-side="right" data-id="2">سد حلقك</button>
+        <button type="button" class="match-item" data-side="right" data-id="1">أبيك مره</button>
+        <button type="button" class="match-item" data-side="right" data-id="5">وأنتِ أنا</button>
+        <button type="button" class="match-item" data-side="right" data-id="3">ليقو</button>
+      </div>
+    </div>
+
+    <p class="match-feedback" id="matchFeedback" aria-live="polite"></p>
+  </section>
+
+  <section class="memory-stage is-hidden" id="memoryStage" dir="rtl" aria-label="لعبة الذاكرة">
+    <header class="memory-header">
+      <p class="memory-progress" id="memoryProgress">0 / 4</p>
+    </header>
+
+    <div class="memory-grid" id="memoryGrid"></div>
+  </section>
+
+  <section class="catch-stage is-hidden" id="catchStage" dir="rtl" aria-label="صيد النجوم">
+    <p class="catch-intro" id="catchIntro">صيدي النجوم عشان تحصلين على الظرف السري !</p>
+    <p class="catch-progress is-hidden" id="catchProgress" aria-live="polite">0 / 10</p>
+    <div class="catch-field" id="catchField" aria-hidden="false"></div>
+  </section>
+
+  <section class="secret-stage is-hidden" id="secretStage" dir="rtl" aria-label="الظرف السري">
+    <p class="secret-intro" id="secretIntro">فكي الشفرة عشان تفتحين الظرف السري !</p>
+
+    <div class="secret-workspace is-hidden" id="secretWorkspace">
+      <div class="secret-envelope-card" id="secretEnvelopeCard">
+        <p class="secret-love-msg" id="secretLoveMsg">أحبك كثير كثير كثير كثير</p>
+
+        <button
+          class="secret-envelope is-locked"
+          id="secretEnvelopeBtn"
+          type="button"
+          aria-expanded="false"
+          aria-disabled="true"
+          aria-label="الظرف السري"
+        >
+          <span class="secret-env-back"></span>
+          <span class="secret-env-front"></span>
+          <span class="secret-env-flap"></span>
+
+          <span class="secret-heart-lock" id="secretHeartLock" aria-hidden="true">
+            <img
+              src="https://i.ibb.co/sJNfzBHf/IMG-0589.jpg"
+              alt=""
+              class="secret-lock-img"
+            />
+          </span>
+        </button>
+      </div>
+
+      <div class="lock-panel" id="lockPanel" role="group" aria-label="قفل الأرقام السري">
+        <div class="lock-dials" dir="ltr">
+          <div class="lock-dial" data-index="0">
+            <button type="button" class="dial-btn dial-up" aria-label="زيادة الرقم الأول">▲</button>
+            <div class="dial-window"><span class="dial-value" id="dialVal0">0</span></div>
+            <button type="button" class="dial-btn dial-down" aria-label="إنقاص الرقم الأول">▼</button>
+            <p class="dial-clue" dir="rtl">تلميح الرقم الأول كم مره تركنا بعض ؟</p>
+          </div>
+
+          <div class="lock-dial" data-index="1">
+            <button type="button" class="dial-btn dial-up" aria-label="زيادة الرقم الثاني">▲</button>
+            <div class="dial-window"><span class="dial-value" id="dialVal1">0</span></div>
+            <button type="button" class="dial-btn dial-down" aria-label="إنقاص الرقم الثاني">▼</button>
+            <p class="dial-clue" dir="rtl">مافيه تلميح خمنيها بنفسك يا شطورة</p>
+          </div>
+
+          <div class="lock-dial" data-index="2">
+            <button type="button" class="dial-btn dial-up" aria-label="زيادة الرقم الثالث">▲</button>
+            <div class="dial-window"><span class="dial-value" id="dialVal2">0</span></div>
+            <button type="button" class="dial-btn dial-down" aria-label="إنقاص الرقم الثالث">▼</button>
+            <p class="dial-clue" dir="rtl">تلميح الرقم الثالث كم ملك موجود بالعالم ؟</p>
+          </div>
+
+          <div class="lock-dial" data-index="3">
+            <button type="button" class="dial-btn dial-up" aria-label="زيادة الرقم الرابع">▲</button>
+            <div class="dial-window"><span class="dial-value" id="dialVal3">0</span></div>
+            <button type="button" class="dial-btn dial-down" aria-label="إنقاص الرقم الرابع">▼</button>
+            <p class="dial-clue" dir="rtl">تلميح الرقم الرابع كم سنة بنكمل ؟</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="finale-stage is-hidden" id="finaleStage" dir="rtl" aria-label="الخاتمة">
+    <div class="finale-frame" id="finaleFrame">
+      <div class="finale-border-layer" id="finaleBorderLayer" aria-hidden="true"></div>
+
+      <div class="finale-content">
+        <p class="finale-heading" dir="ltr">Happy new year</p>
+        <p class="finale-message">
+          أحبك كثير وأتمنى دايم كل سنين عمَري وكل مناسبات الدنيا أنتِ تكونين موجودة فيها محظوظ بوجودك ومحظوظ إن مسّرات حياتي كلها معك خطوة بخطوة وأتمنى اللي سويته أعجبك دلوعتي
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <audio
+    id="bgMusic"
+    src="https://raw.githubusercontent.com/22zh2shv8z-stack/-/refs/heads/main/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89%202.mp3"
+    loop
+    preload="auto"
+  ></audio>
+
+  <button
+    type="button"
+    class="music-toggle"
+    id="musicToggle"
+    aria-label="تشغيل أو إيقاف الموسيقى"
+    aria-pressed="false"
+  >
+    ♪
+  </button>
+
+  <script src="./script.js"></script>
+</body>
+</html>
